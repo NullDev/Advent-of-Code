@@ -10,6 +10,7 @@
   },
   "packageManager": "bun@1.3.0",
   "scripts": {
+    "start:2026": "bun ./scripts/start_all.js 2026",
     "start:2025": "bun ./scripts/start_all.js 2025",
     "start:2024": "bun ./scripts/start_all.js 2024",
     "start:2023": "bun ./scripts/start_all.js 2023",
