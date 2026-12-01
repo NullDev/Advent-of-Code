@@ -12,10 +12,10 @@ const INPUT = String(fs.readFileSync(path.join(__dirname, "input.txt"))).trim().
 
 const pStart = performance.now();
 
-const res = [...INPUT.reduce((counts, n) => counts.set(n, (counts.get(n) ?? 0) + 1), new Map())]
-    .sort((a, b) => b[1] - a[1])
+const res = [...Map.groupBy(INPUT, n => n).values()]
+    .sort((a, b) => b.length - a.length)
     .slice(0, 3)
-    .reduce((product, [n]) => product * n, 1);
+    .reduce((prod, [n]) => prod * n, 1);
 
 const pEnd = performance.now();
 
