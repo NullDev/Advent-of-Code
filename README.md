@@ -156,6 +156,9 @@ I also tried to experiment with a couple of different things:
 - One-Liner in both [Day_08/part_1.js](https://github.com/NullDev/Advent-of-Code/blob/master/2025/Day_08/part_1.js) and [Day_08/part_2.js](https://github.com/NullDev/Advent-of-Code/blob/master/2025/Day_08/part_2.js)
 - One-Liner in [Day_09/part_1.js](https://github.com/NullDev/Advent-of-Code/blob/master/2025/Day_09/part_1.js)
 
+**2026** <a name="best-2026"></a>
+- One-Liner in both [Day_01/part_1.js](https://github.com/NullDev/Advent-of-Code/blob/master/2026/Day_01/part_1.js) and [Day_01/part_2.js](https://github.com/NullDev/Advent-of-Code/blob/master/2026/Day_01/part_2.js)
+
 <hr>
 
 ## :rocket: Benchmarks Preview
