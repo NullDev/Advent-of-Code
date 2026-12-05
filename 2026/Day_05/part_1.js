@@ -24,7 +24,7 @@ const res = ((seen = new Set([0n]), ops = Array.from(INPUT.matchAll(/\[(.+?)\]/g
                         : n => BigInt(`${n}${a}`),
 )) => ([1, 2, 3].reduce(
     head => head.flatMap(n => ops.map(op => op(n)).filter(m => !seen.has(m) && seen.add(m))), [0n],
-), [...seen].reduce((acc) => acc + n, 0n)))();
+), [...seen].reduce((acc, n) => acc + n, 0n)))();
 
 const pEnd = performance.now();
 
