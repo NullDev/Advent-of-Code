@@ -14,6 +14,7 @@ const pStart = performance.now();
 
 let RES;
 
+// @ts-ignore
 const sol = function(n, v){
     const INT = [...INPUT];
     (INT[1] = n) && (INT[2] = v);
