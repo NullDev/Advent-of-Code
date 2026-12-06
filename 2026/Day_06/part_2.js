@@ -34,7 +34,7 @@ const [res] = [Map.groupBy(
         id, a = d0.get(id) - d0.get("1"), b = d1.get(id) - d1.get("1"),
     ) => [(a - b) / 2, (a + b) / 2],
 ) => [0, 1].flatMap(
-    axis => [-1, 1].flatMap(sx => [-1, 1].map(sy = p => [47 + sx * p[axis], 30 + sy * p[1 - axis]])),
+    axis => [-1, 1].flatMap(sx => [-1, 1].map(sy => p => [47 + sx * p[axis], 30 + sy * p[1 - axis]])),
 ).find(ins => [["2", 29, 59], ["3", 56, 35]].every(
     ([id, ...coords]) => ins(offset(id)).every((v, i) => v === coords[i]),
 ))(offset("2026")).join(","));
