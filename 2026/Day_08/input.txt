@@ -1,0 +1,3 @@
+Seed: vgbkdrqc
+Password start: 1279
+Password length: 16
