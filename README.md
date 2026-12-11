@@ -167,6 +167,7 @@ I also tried to experiment with a couple of different things:
 - One-Liner in both [Day_08/part_1.js](https://github.com/NullDev/Advent-of-Code/blob/master/2026/Day_08/part_1.js) and [Day_08/part_2.js](https://github.com/NullDev/Advent-of-Code/blob/master/2026/Day_08/part_2.js)
 - Very cursed One-Liner in [Day_09/part_1.js](https://github.com/NullDev/Advent-of-Code/blob/master/2026/Day_09/part_1.js) and EXTREMELY cursed One-Liner in [Day_09/part_2.js](https://github.com/NullDev/Advent-of-Code/blob/master/2026/Day_09/part_2.js)
 - Very cursed One-Liner in [Day_10/part_1.js](https://github.com/NullDev/Advent-of-Code/blob/master/2026/Day_10/part_1.js) and EXTREMELY cursed One-Liner in [Day_10/part_2.js](https://github.com/NullDev/Advent-of-Code/blob/master/2026/Day_10/part_2.js)
+- One-Liner in [Day_11/part_1.js](https://github.com/NullDev/Advent-of-Code/blob/master/2026/Day_11/part_1.js) and very cursed One-Liner in [Day_11/part_2.js](https://github.com/NullDev/Advent-of-Code/blob/master/2026/Day_11/part_2.js)
 
 <hr>
 
